@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Maize die body with rounded corners -->
+    <path
+        android:fillColor="#FFCB05"
+        android:pathData="M18,28 Q18,18 28,18 L80,18 Q90,18 90,28 L90,80 Q90,90 80,90 L28,90 Q18,90 18,80 Z"/>
+
+    <!-- Four corner pips in blue -->
+    <path
+        android:fillColor="#00274C"
+        android:pathData="M33,33 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"/>
+    <path
+        android:fillColor="#00274C"
+        android:pathData="M75,33 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"/>
+    <path
+        android:fillColor="#00274C"
+        android:pathData="M33,75 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"/>
+    <path
+        android:fillColor="#00274C"
+        android:pathData="M75,75 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"/>
+</vector>
